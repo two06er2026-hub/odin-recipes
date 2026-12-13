@@ -1,0 +1,70 @@
+body
+{font-size: 20px;}
+
+
+
+.green
+{background-color: rgb(148, 222, 148);
+display: block;
+margin: 0px auto;
+text-align: center;
+padding: 20px;
+font-size: 42px;
+color: rgb(15, 51, 39);}
+
+.plate
+{text-align: center;
+margin-top: 10px;}
+
+.content
+{
+background-color: rgb(255, 165, 127);
+color: rgb(255, 0, 204);
+padding: 20px;}
+
+.Delicious
+{color: black;}
+
+.home
+{text-align: center;
+color: burlywood;
+font-size: 30px;}
+.odin
+{background-color: aquamarine;
+padding: 20px;
+font-size: 42px;
+text-align: center;}
+
+
+.all 
+{background-color: coral;
+color: rgb(231, 239, 231);
+font-size: 30px;
+text-align: center;}
+
+
+.odin-recipes
+ {background-color: rgb(60, 0, 255);}
+
+
+.green-enchiladas
+{background-color: aqua;}
+
+
+.steak
+{font-size: 42px;
+    text-align: center;
+}
+
+.spinach
+{text-align: center;}
+
+.stuffed
+{font-size: 42px;}
+
+.fajita
+{text-align: center;}
+
+.p 
+{margin: 20px;
+color: blueviolet;}
